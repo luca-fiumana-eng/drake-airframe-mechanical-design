@@ -1,4 +1,4 @@
-# Italdron Drake — Mechanical Airframe
+# Italdron Drake - Mechanical Airframe
 
 <p align="center">
   <img src="media/renders/drake-hero.png" alt="Rendering of the Italdron Drake airframe" width="900">
