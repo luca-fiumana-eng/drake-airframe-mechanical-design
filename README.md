@@ -18,7 +18,7 @@ This repository documents the mechanical design of the Drake remotely piloted ai
 | Mechanical validation | No structural FEA, material allowables, impact test data or as-built mass properties are supplied with this reconstruction. |
 | Patent source | The repaired Italian technical text supplied by the inventor is included with provenance notes. The supplied text does not contain its publication number or official register link. |
 
-Italdron's historical article reports a rotor-tip-to-rotor-tip span of 2.2 m, a maximum payload of 20 kg, an endurance of about one hour depending on configuration, and planned four- and eight-rotor versions. These are company-published historical figures; they are not measurements extracted from this CAD model. [Italdron article, 1 September 2015](https://www.italdron.com/it/news/italdron-protagonista-di-multirotor-world-con-drake/)
+Italdron's historical article reports a rotor-tip-to-rotor-tip span of 2.2 m, a maximum payload of 20 kg, an endurance of about one hour depending on configuration, and planned four- and eight-rotor versions. 
 
 ## Airframe views
 
