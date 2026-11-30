@@ -1,7 +1,7 @@
 # Italdron Drake - Mechanical Airframe
 
 <p align="center">
-  <img src="media/renders/drake-hero.png" alt="Rendering of the Italdron Drake airframe" width="900">
+  <img src="media/prototype-2014/2014-06-13-prototype-with-inventor.png" alt="Drake prototype with its inventor in the workshop, June 2014" width="480"> <img src="media/renders/drake-hero.png" alt="Rendering of the Italdron Drake airframe" width="480">
 </p>
 
 <p align="center"><em>Mechanical architecture, CAD reconstruction, prototype history and patent reference.</em></p>
