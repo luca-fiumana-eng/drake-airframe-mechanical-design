@@ -42,7 +42,12 @@ The rendered images are visual references. The native CAD and STEP files are the
 - [Verification status and next analyses](docs/verification-status.md)
 - [CAD file notes](cad/README.md)
 - [Photo and rendering index](media/README.md)
+- [CAM program archive and contribution](manufacturing/cam/README.md)
 - [Patent source and feature map](references/patent/README.md)
+
+## CAM and machining
+
+I prepared the CAM toolpaths for the parts documented here on my own, as part of the mechanical-design work. I include the archived NC exports to record that contribution; they document CAM programming, not every step of fabrication or assembly.
 
 ## Mechanical concept
 

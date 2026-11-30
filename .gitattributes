@@ -1,3 +1,4 @@
 # Keep CAD source exports byte-for-byte stable across Windows and Unix checkouts.
 *.step -text
 *.FCStd binary
+manufacturing/cam/** -text
