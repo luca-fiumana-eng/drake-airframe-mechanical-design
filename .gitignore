@@ -1,0 +1,9 @@
+# FreeCAD backups and autosaves
+*.FCBak
+*.FCStd1
+*.FCStd2
+*.autosave
+
+# Operating-system metadata
+.DS_Store
+Thumbs.db
