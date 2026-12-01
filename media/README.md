@@ -34,7 +34,7 @@ The filenames encode the dates supplied with the historical photographs. Caption
 - [12 June 2014 — fuselage surface](prototype-2014/2014-06-12-fuselage-surface.jpg)
 - [12 June 2014 — canopy and body](prototype-2014/2014-06-12-canopy-and-body.jpg)
 - [13 June 2014 — workshop assembly](prototype-2014/2014-06-13-workshop-assembly.jpg)
-- [13 June 2014 — prototype with its inventor](prototype-2014/2014-06-13-prototype-with-inventor.png) (featured on the repository front page)
+- [13 June 2014 — prototype in the workshop](prototype-2014/2014-06-13-prototype-with-inventor.png) (featured on the repository front page)
 - [18 June 2014 — exhibition display](exhibition/2014-06-18-drake-display.jpg)
 
 ## Concept illustrations

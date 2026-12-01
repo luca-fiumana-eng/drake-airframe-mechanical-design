@@ -1,6 +1,6 @@
 # CAM program archive
 
-This directory contains 14 historical NC program exports supplied by Luca Fiumana for the Drake mechanical project. The original filenames and contents are preserved, with separate folders used where the source folders contained identically named files.
+This directory contains 14 historical NC program exports from my work on the Drake mechanical project. The original filenames and contents are preserved, with separate folders used where the source folders contained identically named files.
 
 ## CAM contribution
 
