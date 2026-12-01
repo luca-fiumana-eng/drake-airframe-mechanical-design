@@ -1,6 +1,6 @@
 # Drake airframe patent reference
 
-## Included text
+## Patent file deposited
 
 [`testo_brev_drake_Rev_A_repaired.docx`](testo_brev_drake_Rev_A_repaired.docx) 
 ## Project History & Intellectual Property
