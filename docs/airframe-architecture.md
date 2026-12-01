@@ -10,7 +10,7 @@ The patent describes a carbon-fibre/Airex sandwich monocoque and moulded composi
 
 | Configuration | Description | Evidence/status |
 |---|---|---|
-| Four rotors | One motor/propeller at each of four beam stations. | First prototype configuration, per the inventor's project history and 2014 photographs. |
+| Four rotors | One motor/propeller at each of four beam stations. | First prototype configuration, per my project history and the 2014 photographs. |
 | Eight rotors | Coaxial motor/propeller pairs at the four beam stations. | Optional arrangement described in the project history and patent; it is not the configuration used for the first prototype or the linked controller baseline. |
 
 The Italdron article reported both four- and eight-rotor versions as planned configurations and published a 2.2 m rotor-tip-to-rotor-tip span, 20 kg maximum payload and approximately one-hour endurance depending on configuration. These values belong to the historical product communication and must not be presented as CAD-derived or independently tested values. [Source](https://www.italdron.com/it/news/italdron-protagonista-di-multirotor-world-con-drake/)

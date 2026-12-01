@@ -1,7 +1,7 @@
 # Italdron Drake - Mechanical Airframe
 
 <p align="center">
-  <img src="media/prototype-2014/2014-06-13-prototype-with-inventor.png" alt="Drake prototype with its inventor in the workshop, June 2014" width="390"> <img src="media/renders/drake-hero.png" alt="Rendering of the Italdron Drake airframe" width="390">
+  <img src="media/prototype-2014/2014-06-13-prototype-with-inventor.png" alt="Drake prototype in the workshop, June 2014" width="390"> <img src="media/renders/drake-hero.png" alt="Rendering of the Italdron Drake airframe" width="390">
 </p>
 
 <p align="center"><em>Mechanical architecture, CAD reconstruction, prototype history and patent reference.</em></p>
@@ -15,8 +15,8 @@ This repository documents the mechanical design of the Drake remotely piloted ai
 | Prototype configuration | Four rotors, as shown in the June 2014 workshop photographs and described in project history. |
 | Alternate airframe configuration | The design accommodates an optional eight-rotor coaxial arrangement; this is distinct from the first four-rotor prototype. |
 | CAD reconstruction | FreeCAD native assembly and STEP exchange model are included. The STEP file declares millimetres. |
-| Mechanical validation | No structural FEA, material allowables, impact test data or as-built mass properties are supplied with this reconstruction. |
-| Patent source | The repaired Italian technical text supplied by the inventor is included with provenance notes. The supplied text does not contain its publication number or official register link. |
+| Mechanical validation | No structural FEA, material allowables, impact test data or as-built mass properties are included in this repository. |
+| Patent source | The Italian technical text of the patent application (No. 102014902268992, UIBM, filed 11 June 2014) is included with a feature map. |
 
 Italdron's historical article reports a rotor-tip-to-rotor-tip span of 2.2 m, a maximum payload of 20 kg, an endurance of about one hour depending on configuration, and planned four- and eight-rotor versions. 
 
@@ -55,8 +55,8 @@ The patent describes a central composite monocoque, four composite motor-support
 
 ## Sources and provenance
 
-- The CAD reconstruction and project history were supplied by Luca Fiumana. The source files are preserved as geometry; this repository does not claim that they are a manufacturing release or a complete as-built record.
-- The patent text is identified as the repaired technical version supplied by the inventor. Filing in 2014 and assignment of rights to Italdron are recorded as project history provided by the inventor.
+- The CAD reconstruction and the project history come from my own records. The source files are preserved as geometry; this repository does not claim that they are a manufacturing release or a complete as-built record.
+- The patent text is the repaired technical version of the application for my design, filed in 2014, with the rights assigned to Italdron.
 - Historical public data and context are linked to the [Italdron Drake article](https://www.italdron.com/it/news/italdron-protagonista-di-multirotor-world-con-drake/).
 - The control-law documentation is maintained separately in [quadrotor-wind-disturbance-control](https://github.com/luca-fiumana-eng/quadrotor-wind-disturbance-control).
 
